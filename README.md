@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on - OutfitIQ - Your AI Fashion Stylist<br>👯 I’m looking to collaborate on – AI and ML based Projects<br>🤝 I’m looking for help with – Real-time project deployment & model optimization<br>🌱 I’m currently learning – Python, SQL, IoT, NLP<br>💬 Ask me about – HackerRank progress, AI projects, Data Analysis<br>⚡ Fun fact – I wake up at 5 AM, balance college, AI, and gym daily!
+🔭 I’m currently working on - OutfitIQ - Your AI Fashion Stylist<br>👯 I’m looking to collaborate on – AI and ML based Projects<br>🤝 I’m looking for help with – Real-time project deployment & model optimization<br>🌱 I’m currently learning – Python for Data analytics, SQL, NLP, Rag, LLM, ML<br>💬 Ask me about – AI & ML projects, Data Analysis<br>⚡ Fun fact – I wake up at 5 AM, balance college, AI, and gym daily!
 
 
 ## 🌐 Socials:
